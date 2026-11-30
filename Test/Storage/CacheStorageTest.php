@@ -69,7 +69,7 @@ class CacheStorageTest extends TestCase
                 match ($matcher->numberOfInvocations()) {
                     1       => $this->assertEquals($param, $this->jsonEncode($existingData)),
                     2       => $this->assertEquals($param, $this->jsonEncode($expectedData)),
-                    default => throw new \LogicException('unexpected amount of calls'),
+                    default => $this->fail('unexpected amount of calls'),
                 };
 
                 return true;
@@ -113,7 +113,7 @@ class CacheStorageTest extends TestCase
                 match ($matcher->numberOfInvocations()) {
                     1       => $this->assertEquals($param, $this->jsonEncode($existingData)),
                     2       => $this->assertEquals($param, $this->jsonEncode($expectedData)),
-                    default => throw new \LogicException('unexpected amount of calls'),
+                    default => $this->fail('unexpected amount of calls'),
                 };
 
                 return true;

@@ -25,6 +25,7 @@
                 <item name="config" xsi:type="array">
                     <item name="component" xsi:type="string">Magento_Ui/js/grid/provider</item>
                     <item name="update_url" xsi:type="url" path="mui/index/render"/>
+                    <item name="aclResource" xsi:type="string">Baldwin_UrlDataIntegrityChecker::catalog_data_integrity</item>
                     <item name="storageConfig" xsi:type="array">
                         <item name="indexField" xsi:type="string">hash</item>
                     </item>
